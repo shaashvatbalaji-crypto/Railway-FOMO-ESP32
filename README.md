@@ -459,6 +459,8 @@ Same output shape   : YES
 Same strongest cell : YES (3, 7)
 Same final decision : YES
 
+
+
 PASS
 
 The INT8 model preserves the FP32 model behavior for this test image.
